@@ -1,0 +1,31 @@
+incident_type,severity,status,attack_vector,assets_affected,time_to_detect_minutes,containment_hours,risk_score
+Credential phishing,High,Contained,Email,3,8,1.4,8
+Malware alert,Medium,Investigating,Endpoint,1,12,0.0,6
+Suspicious login,Low,Closed,Identity,1,4,0.5,3
+Ransomware attempt,Critical,Contained,Endpoint,14,3,2.8,10
+Exposed cloud storage,High,Remediated,Cloud configuration,2,46,5.2,8
+Brute-force activity,Medium,Blocked,Remote access,1,2,0.2,5
+Lost company device,Medium,Contained,Physical device,1,35,1.1,5
+Unpatched server,High,Remediated,Software vulnerability,4,180,9.5,8
+Malicious attachment,High,Contained,Email,6,6,1.8,8
+Web application probing,Low,Monitoring,Internet-facing service,2,18,0.0,3
+Privileged account misuse,Critical,Investigating,Identity,2,22,0.0,10
+USB malware alert,Medium,Contained,Removable media,1,5,0.7,6
+Data exfiltration alert,Critical,Contained,Cloud service,5,14,3.6,10
+DNS tunneling,High,Investigating,Network,3,31,0.0,8
+Fake software update,Medium,Closed,User download,2,9,1.0,5
+MFA fatigue attempt,High,Blocked,Identity,1,3,0.3,7
+Database misconfiguration,High,Remediated,Cloud configuration,1,95,4.0,8
+Bot traffic,Low,Monitoring,Internet-facing service,1,1,0.0,2
+Business email compromise,Critical,Contained,Email,4,17,2.2,10
+Endpoint policy violation,Low,Closed,Endpoint,1,11,0.8,3
+Certificate expiry,Medium,Remediated,Infrastructure,3,72,2.7,4
+Third-party access anomaly,High,Investigating,Vendor connection,2,28,0.0,7
+SQL injection attempt,Medium,Blocked,Web application,1,2,0.2,5
+Sensitive file shared,High,Contained,Cloud service,8,38,2.3,7
+Unusual admin activity,Critical,Closed,Identity,1,7,1.5,9
+Endpoint encryption alert,Medium,Contained,Endpoint,2,5,0.6,5
+Shadow IT discovery,Low,Monitoring,Unapproved application,5,240,0.0,3
+VPN configuration exposure,High,Remediated,Remote access,1,52,3.1,8
+Service account key leak,Critical,Contained,Source repository,3,13,1.2,10
+Network scan activity,Low,Blocked,Network,2,1,0.1,2

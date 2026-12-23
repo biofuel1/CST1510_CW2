@@ -1,0 +1,31 @@
+ticket_type,department,priority,status,resolution_hours,affected_users,satisfaction_score
+Password reset,Finance,Low,Closed,0.4,1,5
+Laptop performance,Marketing,Medium,Resolved,5.2,1,4
+Email access,Human Resources,High,Closed,2.1,2,5
+Wi-Fi connectivity,Operations,Medium,Closed,3.6,8,4
+Software installation,Engineering,Low,Resolved,6.4,1,4
+Printer issue,Finance,Low,Closed,1.3,4,3
+VPN access,Sales,High,Closed,2.8,3,5
+Account locked,Human Resources,Medium,Closed,0.7,1,5
+File recovery,Legal,High,Resolved,8.5,1,4
+Shared drive access,Operations,Medium,In Progress,4.2,12,0
+Monitor replacement,Engineering,Low,Closed,10.0,1,4
+Video meeting issue,Marketing,Medium,Resolved,2.5,6,3
+New starter setup,Human Resources,High,Closed,7.2,1,5
+Mobile device support,Sales,Medium,Closed,3.1,2,4
+Database access,Engineering,High,In Progress,5.6,2,0
+Phishing report,Finance,High,Closed,0.3,1,5
+Operating system update,Legal,Medium,Resolved,9.4,5,4
+Cloud storage sync,Marketing,Medium,Closed,4.8,3,3
+Keyboard replacement,Operations,Low,Closed,1.1,1,5
+Business application error,Finance,Critical,Resolved,12.6,18,4
+Remote desktop access,Engineering,High,Closed,2.2,2,4
+New equipment request,Sales,Low,Open,0.0,1,0
+Calendar permissions,Human Resources,Low,Closed,1.6,3,5
+Network outage,Operations,Critical,Resolved,3.4,42,4
+Audio device issue,Marketing,Low,Closed,0.9,1,4
+Data export request,Legal,Medium,Open,0.0,2,0
+Application licensing,Engineering,Medium,Resolved,6.8,7,3
+Multi-factor setup,Finance,High,Closed,1.2,1,5
+Docking station issue,Operations,Low,Closed,2.7,2,4
+Shared mailbox access,Sales,Medium,In Progress,3.9,4,0
